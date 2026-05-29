@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hello World</h1> 
+    <p>lucious <br>delicious</p>
+    <!-- <img src="https://images.pexels.com/photos/36717/amazing-animal-beautiful-beautifull.jpg?cs=srgb&dl=pexels-pixabay-36717.jpg&fm=jpg" alt="Areyy!"> -->
+    <div id="box">
+    <form>
+        <input type="text" placeholder="enter your text">
+        <br>
+        <input type="number" placeholder="enter your number">
+        <br>
+        <input type="email" placeholder="enter your email">
+        <br>
+        <input type="password" placeholder="enter your password">
+        <br>
+        <input type="date" placeholder="enter your date">
+        <br>
+        <input type="time" placeholder="enter your time">
+        <br>
+        <button>submit</button>
+        <br>
+        <button>cancel</button>
+        <br>
+    </form>
+    </div>
+    <div id = "description">
+        <dl>
+            <dt>BFS</dt>
+            <dd>Breadth-First Search — explores level by level</dd>
+            <dt>DFS</dt>
+            <dd>Depth-First Search — explores one path completely before backtracking</dd>
+        </dl>
+    </div>
+    <p>
+  My CGPA is <span style="color: green; font-weight: bold;">9.18</span> out of 10.
+  I solved <span style="color:brown; font-weight: bold; text-decoration: underline">900+</span> LeetCode problems.
+    </p>
+<canvas id="myCanvas" width="1000" height="1600" padding="20px 30px 40px 50px" ></canvas>
+<script>
+  const canvas = document.getElementById('myCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = 'black';
+  ctx.fillRect(10, 10, 100, 50);  // draws a blue rectangle
+</script>
+</body>
+</html>
+<!-- 
+    1. this is called comments
+    2. h1 is called the heading 1 style and we have till h6 styles
+    3. p for paragraph
+    4. img for the images
+    5. form for a form and it needs the input files with types, placeholder will show default text
+    6. it is mandatory to link the css file in the html by selecting, the <link rel = "stylesheet" href = "styles.css">
+    7. for the specific properties in the css we need to give the headings or the containers either
+    id or a class 
+    - id is for uniquely identifying containers (can be accessed by using #id)
+    - class is for group/multiple containers to get the same properties (can be used as .class)
+    8. div tag is used for boxing and keeping elements algined, it will keep the things to mainting
+    the properties that we use in the css.
+    9. for download, cancel we use button 
+    10. if we use nested <div> we have to use % in the child one so that it processes acc. to the
+        parent one
+    11. padding  = 10px 20px means 10 for both top, bottom; 20 for both left and right
+    12. if we use :hover, when we hover, things will change.
+    13.
+
+
+
+
+
+
+    -->

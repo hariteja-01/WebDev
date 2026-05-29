@@ -1,0 +1,38 @@
+*{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    margin: 0;
+    padding: 0;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+#box{
+    margin-left: 100px;
+    margin-top: 50px;
+    background-color: pink;
+    padding-left: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    animation: fadeIn 2.5 ease forwards;
+}
+#box:hover{
+    background-color: yellow;
+    cursor: pointer;
+    text-align: center;
+    text-shadow: firebrick;
+    text-decoration: underline;
+    font-family: 'Courier New';
+    z-index: 1;
+}
+#description{
+    margin: 100px;
+    padding: 50px 20px;
+    text-align: center;
+    background-color: aliceblue;
+    z-index: 2;
+}
